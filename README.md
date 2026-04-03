@@ -87,8 +87,7 @@ Student performance prediction/
 │   ├── Student_Performance_Prediction_Report.docx 
 │   └── AI_Student_Performance_Prediction.pptx 
 ├── run_logistic_regression.py        # Independent Logistic Regression Script
-├── run_random_forest.py              # Independent Random Forest Script
-├── generate_report.py                # Utilities for generating word reports
+├── run_random_forest.py              # Independent Random Forest Script               
 ├── requirements.txt
 └── README.md
 ```
