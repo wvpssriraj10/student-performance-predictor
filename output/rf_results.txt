@@ -1,0 +1,24 @@
+Student Performance Prediction - Random Forest
+========================================================
+Configuration:
+  - Random state: 42
+  - Split: 80% train, 20% test (by student - no leakage)
+  - Class weight: balanced
+
+Evaluation Metrics:
+  Training Accuracy: 0.9185
+  Testing Accuracy:  0.8857
+  Precision:         0.9730
+  Recall:            0.8780
+  F1 Score:          0.9231
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        Fail       0.68      0.91      0.78        46
+        Pass       0.97      0.88      0.92       164
+
+    accuracy                           0.89       210
+   macro avg       0.83      0.90      0.85       210
+weighted avg       0.91      0.89      0.89       210
+

@@ -1,0 +1,24 @@
+Student Performance Prediction - Method 1 (Logistic Regression)
+========================================================
+Configuration:
+  - Random state: 42
+  - Split: 80% train, 20% test (by student - no leakage)
+  - Class weight: balanced
+
+Evaluation Metrics:
+  Training Accuracy: 0.9005
+  Testing Accuracy:  0.8667
+  Precision: 0.9722
+  Recall:    0.8537
+  F1 Score:  0.9091
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        Fail       0.64      0.91      0.75        46
+        Pass       0.97      0.85      0.91       164
+
+    accuracy                           0.87       210
+   macro avg       0.80      0.88      0.83       210
+weighted avg       0.90      0.87      0.87       210
+
